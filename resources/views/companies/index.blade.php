@@ -5,9 +5,8 @@
     <div class="row justify-content-center">
         <div class="col-md-12">
             <div class="card">
-                <div class="card-header d-flex justify-content-between align-items-center" style="background-color: #FF6B4A; color: white;">
+                <div class="card-header" style="background-color: #FF6B4A; color: white;">
                     <h4 class="mb-0">Companies</h4>
-                    <a href="{{ route('companies.create') }}" class="btn btn-light">Add New Company</a>
                 </div>
 
                 <div class="card-body">
@@ -74,6 +73,10 @@
                                 @endforelse
                             </tbody>
                         </table>
+                    </div>
+                    
+                    <div class="mt-3">
+                        <a href="{{ route('companies.create') }}" class="btn btn-primary" style="background-color: #FF6B4A; border-color: #FF6B4A;">Add New Company</a>
                     </div>
                 </div>
             </div>
