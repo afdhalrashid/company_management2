@@ -12,17 +12,16 @@
 
                 <div class="card-body">
                     <h6 class="text-uppercase text-muted mb-3" style="font-weight: 600; font-size: 0.875rem;">COMPANY INFORMATION</h6>
-                    <h6 class="text-uppercase text-muted mb-3" style="font-weight: 600; font-size: 0.875rem;">COMPANY INFORMATION</h6>
                     <form id="company-form" action="{{ route('companies.store') }}" method="POST" enctype="multipart/form-data">
                         @csrf
 
                         <div class="row">
                             <div class="col-md-6 mb-3">
                                 <label for="name" class="form-label">Name</label>
-                            <input type="text" 
-                                   class="form-control @error('name') is-invalid @enderror" 
-                                   id="name" 
-                                   name="name" 
+                            <input type="text"
+                                   class="form-control @error('name') is-invalid @enderror"
+                                   id="name"
+                                   name="name"
                                    value="{{ old('name') }}"
                                    required>
                                 @error('name')
@@ -32,10 +31,10 @@
 
                             <div class="col-md-6 mb-3">
                                 <label for="email" class="form-label">Email address</label>
-                            <input type="email" 
-                                   class="form-control @error('email') is-invalid @enderror" 
-                                   id="email" 
-                                   name="email" 
+                            <input type="email"
+                                   class="form-control @error('email') is-invalid @enderror"
+                                   id="email"
+                                   name="email"
                                    value="{{ old('email') }}">
                                 @error('email')
                                     <div class="invalid-feedback">{{ $message }}</div>
@@ -46,9 +45,9 @@
                         <div class="row">
                             <div class="col-md-6 mb-3">
                                 <label for="logo" class="form-label">Logo</label>
-                                <input type="file" 
-                                       class="form-control @error('logo') is-invalid @enderror" 
-                                       id="logo" 
+                                <input type="file"
+                                       class="form-control @error('logo') is-invalid @enderror"
+                                       id="logo"
                                        name="logo"
                                        accept="image/*">
                                 @error('logo')
@@ -58,10 +57,10 @@
 
                             <div class="col-md-6 mb-3">
                                 <label for="website" class="form-label">Website</label>
-                            <input type="url" 
-                                   class="form-control @error('website') is-invalid @enderror" 
-                                   id="website" 
-                                   name="website" 
+                            <input type="url"
+                                   class="form-control @error('website') is-invalid @enderror"
+                                   id="website"
+                                   name="website"
                                    value="{{ old('website') }}"
                                    placeholder="https://example.com">
                                 @error('website')
